@@ -8,6 +8,7 @@
   </p>
 
   <p align="center">
+    <a href="https://aayushtyagi.live"><img src="https://img.shields.io/badge/Live%20Site-aayushtyagi.live-A88B62?style=for-the-badge&labelColor=15171A&logo=googlechrome&logoColor=white" alt="Live Site" /></a>
     <a href="https://github.com/aayushtyagi00/aayush-tyagi-portfolio/stargazers"><img src="https://img.shields.io/github/stars/aayushtyagi00/aayush-tyagi-portfolio?style=for-the-badge&color=A88B62&logo=github" alt="Stars" /></a>
     <a href="https://github.com/aayushtyagi00/aayush-tyagi-portfolio/network/members"><img src="https://img.shields.io/github/forks/aayushtyagi00/aayush-tyagi-portfolio?style=for-the-badge&color=A88B62&logo=github" alt="Forks" /></a>
     <a href="https://github.com/aayushtyagi00/aayush-tyagi-portfolio/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-202328?style=for-the-badge&labelColor=15171A&color=A88B62" alt="License" /></a>
@@ -23,6 +24,7 @@
   </p>
 
   <h4>
+    <a href="https://aayushtyagi.live">Live Site</a> •
     <a href="#-overview">Overview</a> •
     <a href="#-key-features">Key Features</a> •
     <a href="#-featured-projects">Featured Projects</a> •
@@ -58,10 +60,10 @@ This platform showcases production-grade full-stack applications, autonomous AI/
 
 | Project | Domain | Architecture / Stack | Description |
 | :--- | :--- | :--- | :--- |
-| **[ExpertEdge](#)** | *Full-Stack & Mobile Architecture* | `React Native` `Firebase` `Razorpay` `Node.js` | 17-screen mobile marketplace linking verified enterprise consultants with clients. Features real-time scheduling, chat, and Indian payment gateway escrow rails. |
-| **[Stock Council AI](#)** | *Autonomous Agentic Networks* | `Claude API` `React` `Supabase` `Bigdata API` | Multi-agent equity intelligence platform. Autonomous AI personas (Technical, Fundamental, Risk) run multi-round debates to synthesize quantitative consensus reports. |
-| **[MindCraft AI](#)** | *Generative AI Systems* | `Gemini API` `React` `Vite` `Tailwind CSS` | Multimodal technical study accelerator that ingests textbooks and papers to synthesize interactive concept maps, active-recall flashcards, and slide decks. |
-| **[Personal AI Voice Agent](#)** | *Voice AI & Automation* | `Bland.ai` `Vapi.ai` `Node.js` `Prompt Engineering` | Sub-500ms low-latency call screening and meeting triage system with custom persona guardrails and direct telephony routing. |
+| **ExpertEdge** | *Full-Stack & Mobile Architecture* | `React Native` `Firebase` `Razorpay` `Node.js` | 17-screen mobile marketplace linking verified enterprise consultants with clients. Features real-time scheduling, chat, and Indian payment gateway escrow rails. |
+| **Stock Council AI** | *Autonomous Agentic Networks* | `Claude API` `React` `Supabase` `Bigdata API` | Multi-agent equity intelligence platform. Autonomous AI personas (Technical, Fundamental, Risk) run multi-round debates to synthesize quantitative consensus reports. |
+| **MindCraft AI** | *Generative AI Systems* | `Gemini API` `React` `Vite` `Tailwind CSS` | Multimodal technical study accelerator that ingests textbooks and papers to synthesize interactive concept maps, active-recall flashcards, and slide decks. |
+| **Personal AI Voice Agent** | *Voice AI & Automation* | `Bland.ai` `Vapi.ai` `Node.js` `Prompt Engineering` | Sub-500ms low-latency call screening and meeting triage system with custom persona guardrails and direct telephony routing. |
 
 ---
 
@@ -170,6 +172,7 @@ npm run preview
 **Aayush Tyagi**  
 *BTech Computer Science (AI & ML) — Lovely Professional University*
 
+- 🌐 **Live Site:** [aayushtyagi.live](https://aayushtyagi.live)
 - 📧 **Email:** [tyagiaayush3030@gmail.com](mailto:tyagiaayush3030@gmail.com)
 - 🐙 **GitHub:** [@aayushtyagi00](https://github.com/aayushtyagi00)
 - 💼 **LinkedIn:** [in/aayushtyagi00](https://linkedin.com/in/aayushtyagi00)
@@ -178,5 +181,5 @@ npm run preview
 ---
 
 <div align="center">
-  <sub>Designed & Developed by Aayush Tyagi. Released under the MIT License.</sub>
+  <sub>Designed & Developed by Aayush Tyagi. Released under the <a href="LICENSE">MIT License</a>.</sub>
 </div>
